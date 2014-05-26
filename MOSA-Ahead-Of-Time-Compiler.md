@@ -27,25 +27,30 @@ The compiler command line switches are split into various categories described b
 
 | Switch | Description |
 |-----------|-----------|
-| -a | Sets the compilation target architecture. As of release 0.1 x86 is the only supported target architecture. |
+| -a | Sets the compilation target architecture. Currently x86 is the only supported target architecture. |
 | -h, -?, --help | Displays the full help of all compiler switches available. |
 | -o | Sets the output file of the compiler. |
 | -v | Displays the mosa compiler version |
 
 ### Optimizations
 
+| Switch | Description |
+|-----------|-----------|
+| -sa | Enabled transformation of IR code into Static Single Assignment (SSA) form |
+| -ssa | Enabled various optimization while in SSA form; such as [strength reduction](http://en.wikipedia.org/wiki/Strength_reduction), [constant folding](http://en.wikipedia.org/wiki/Constant_folding), [copy propagation](http://en.wikipedia.org/wiki/Copy_propagation) and [dead code elimination](http://en.wikipedia.org/wiki/Dead_code_elimination) |
+
 ### Linker
 
 | Switch | Description |
 |-----------|-----------|
-| -f, --format | Sets the format of the output file to produce. As of release 0.1 this switch can take the values PE, ELF32 or ELF64. The first indicates a portable executable format binary, the second a 32-bit ELF binary and the third is a 64-bit ELF binary. |
+| -f, --format | Sets the format of the output file to produce. Currently this switch can take the values PE or ELF32. The first indicates a portable executable format binary, the second a 32-bit ELF binary. |
 | --map | Emits a map file of the generated binary. The map file specifies the file and memory positions of functions, static data members and compiler generated members. |
 
 ### Booting
 
 | Switch | Description |
 |-----------|-----------|
-| -b, --boot | Indicates that the generated binary is a bootable kernel image. A regular executable is generated without this switch. Release 0.1 only supports the multiboot specification 0.6.95. To use it, specify mb0.7.  |
+| -b, --boot | Indicates that the generated binary is a bootable kernel image. A regular executable is generated without this switch. Currently, only multiboot specification 0.6.95 is supported. To use it, specify mb0.7. |
 
 ### Examples
 
