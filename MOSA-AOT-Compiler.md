@@ -1,4 +1,4 @@
-The MOSA Ahead-Of-Time compiler is used to create native code binaries and bootable kernel images from managed code. The compiler uses the facilities provided by the MOSA Compiler Framework. 
+The MOSA Ahead-Of-Time (AOT) Compiler is used to create native code binaries and bootable kernel images from managed code. The compiler uses the facilities provided by the MOSA Compiler Framework. 
 
 ### General Usage
 
