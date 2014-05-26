@@ -7,7 +7,7 @@ The compiler is a command line application, which provides a set of command line
 <pre>
 mosacl
 </pre>
-If the compiler is available on your system, the following output should be visible (as of release 0.1)
+If the compiler is available on your system, the following output should be visible (as of release 1.3)
 
 <pre>
 MOSA AOT Compiler, Version 1.3 'Neptune'
