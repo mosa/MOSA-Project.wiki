@@ -4,7 +4,7 @@ The Managed Operating System Alliance (MOSA) provides a set of tools, specificat
 * [[MOSA Framework]]
 * [[MOSA Tools]]
 
-More questions are answered in our [[FAQ|Frequently Asked Questions]] Section.
+More questions are answered in our [[Frequently Asked Questions]] section.
 
 ### Join the Discussion
 
