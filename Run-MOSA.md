@@ -23,4 +23,4 @@ The scripts will:
 * Create an virtual disk image, format it, and then copy the compiled binary and boot loader to the disk image.
 * Launch QEMU with the virtual disk image.
 
-See some [Screenshots].
+See some [[Screenshots]].
