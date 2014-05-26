@@ -6,11 +6,11 @@ The Managed Operating System Alliance (MOSA) provides a set of tools, specificat
 
 More questions are answered in our [[FAQ|Frequently Asked Questions]] Section.
 
-## Join the Discussion
+### Join the Discussion
 
 We have our own IRC chat channel #mosa on irc.freenode.org ([browser-based IRC client](http://webchat.freenode.net/?channels=mosa)).
 
-## Participate in the Development
+### Participate in the Development
 
 * [[Download MOSA]]
 * [[Run MOSA]]
@@ -18,7 +18,7 @@ We have our own IRC chat channel #mosa on irc.freenode.org ([browser-based IRC c
 * [[Run the Automated Test Suite]]
 * [[Development Status]]
  
-## More Information
+### More Information
 
 * [[License]]
 * [[Authors]]
