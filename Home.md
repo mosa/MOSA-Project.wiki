@@ -1,7 +1,7 @@
 The Managed Operating System Alliance (MOSA) provides a set of tools, specifications and source code to foster development of managed operating systems based on the Common Intermediate Language. The Framework is divided into:
 
-* [[MOSA Compiler Framework]]
-* [[MOSA Framework]]
+* [[Compiler Framework]]
+* [[Framework]]
 * [[MOSA Tools]]
 
 More questions are answered in our [[Frequently Asked Questions]] section.
