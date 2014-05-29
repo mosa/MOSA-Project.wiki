@@ -1,4 +1,4 @@
-The MOSA Device Drivers is a framework to develop modular, layered device drivers. It is a subproject of the [[MOSA Framework]].
+The MOSA Device Drivers is a framework to develop modular, layered device drivers. It is a subproject of the MOSA [[Framework]].
 
 The framework consists of two parts: [[Device Drivers]] and [[Device System]]. 
 
