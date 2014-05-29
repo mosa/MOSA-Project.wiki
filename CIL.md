@@ -1,0 +1,1 @@
+The Common Intermediate Language is defined in the CIL specifications. All opcodes defined there have an equivalent instruction class in the CIL intermediate representation. The classes of the CIL intermediate representation can be found in the Source/Mosa.Compiler.Framework/CIL folder.
