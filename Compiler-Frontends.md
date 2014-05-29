@@ -1,6 +1,6 @@
-The MOSA Compiler Framework is agnostic to the source of its intermediate representation. The compiler framework should be able to handle various sources of its code, such as .NET CIL, Java byte code or other "P-Code Machine":http://en.wikipedia.org/wiki/P-Code_languages.
+The MOSA Compiler Framework is agnostic to the source of its intermediate representation. The compiler framework should be able to handle various sources of its code, such as .NET CIL, Java byte code or other "[P-Code Machine](http://en.wikipedia.org/wiki/P-Code_languages)".
 
-h2. .NET CIL compilation related stages
+**.NET CIL compilation related stages**
 
 Compiling CIL with the compiler framework requires the first five stages of the compilation pipeline to be:
 
