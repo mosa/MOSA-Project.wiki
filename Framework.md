@@ -2,7 +2,7 @@ MOSA stands for the Managed Operating System Alliance. This framework is the res
 
 **Architecture**
 
-MOSA provides a highly modular architecture in order to foster contributions and reuse. To achieve these goals, the architecture frequently uses interfaces to connect independent parts of an operating system together. For example all kernel services are specified by interfaces - we do not specify or force certain implementations. An operating system based on MOSA can choose to implement these kernel services differently. These interfaces are documented in the [[MOSA Architecture]] section and other wiki pages.
+MOSA provides a highly modular architecture in order to foster contributions and reuse. To achieve these goals, the architecture frequently uses interfaces to connect independent parts of an operating system together. For example all kernel services are specified by interfaces - we do not specify or force certain implementations. An operating system based on MOSA can choose to implement these kernel services differently. These interfaces are documented in the [[Architecture]] section and other wiki pages.
 
 **Components of the MOSA framework**
 
@@ -14,12 +14,12 @@ The MOSA [Compiler Framework] provides an highly modular, reusable and extensibl
 
 **MOSA Device Drivers Framework**
 
-The [[MOSA Device Drivers Framework]] is a framework to develop modular, layered device drivers. It is a subproject of the MOSA Framework.
+The MOSA [[Device Drivers Framework]] is a framework to develop modular, layered device drivers. It is a subproject of the MOSA Framework.
 
 **MOSA Kernel**
 
-The [[MOSA Kernel]] component holds the interface definitions for [Specifications] published as part of the MOSA effort. These interfaces allow for the highly modular approach of MOSA. All components depend on these interfaces and these interfaces are the only means to communicate with other components.
+The MOSA [[Kernel]] component holds the interface definitions for [Specifications] published as part of the MOSA effort. These interfaces allow for the highly modular approach of MOSA. All components depend on these interfaces and these interfaces are the only means to communicate with other components.
 
 **MOSA Runtime**
 
-The [[MOSA Runtime]] component aims to provide an implementation of the Common Language Infrastructure. It includes the virtual execution system (VES), metadata support, the common type system and garbage collection algorithms.
+The MOSA [[Runtime]] component aims to provide an implementation of the Common Language Infrastructure. It includes the virtual execution system (VES), metadata support, the common type system and garbage collection algorithms.
