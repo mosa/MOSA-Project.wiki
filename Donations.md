@@ -1,6 +1,4 @@
-You can support the Managed Operating System Alliance website with a small donation via PayPal.  
-
-All donations will be used to offset the annual domain registration and sponsor [bounties](https://www.bountysource.com/trackers/403669-mosa-project).
+You can support the Managed Operating System Alliance website with a small donation via PayPal. All donations will be used to offset the annual domain registration and sponsor [bounties](https://www.bountysource.com/trackers/403669-mosa-project).
 
 Click [donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=8085818) to submit a donation using PayPal. Please indicate whether you would like your donation to remain anonymous, otherwise you will be listed as a sponsor. You can do this as a message in PayPal. Thank you for your support!
 
