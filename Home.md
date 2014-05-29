@@ -24,7 +24,6 @@ We have our own IRC chat channel #mosa on irc.freenode.org ([browser-based IRC c
 
 ### Participate in the Development
 
-* [[Download MOSA]]
 * [[Run MOSA]]
 * [[Get Involved]]
 * Run the [[Automated Test Suite]]
