@@ -18,13 +18,8 @@ The following optimization stages are available in the MOSA compiler:
 
 The set of available optimizations is growing as these can be developed and tested independently. The MOSA compiler is developed to be open for research purposes and we hope to receive some research results as additional optimization stages.
 
-**Features**
-
-* [[Profile Conformance Check Stages]]
-* [[Various Linker Formats|Linker]]
-
 **Testing**
 
-The MOSA source tree includes extensive tests of the MOSA compiler framework. To run the tests you should consult the [[Running Automated Test Suite]] page. 
+The MOSA source tree includes extensive tests of the MOSA compiler framework. To run the tests you should consult the running [[Automated Test Suite]] page. 
 
 Note that these tests are rather dependent on the compilation stages setup, so if you use a different set of optimization stages you need to match up the test framework.
