@@ -6,7 +6,7 @@ Click [donate](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button
 
 **Other ways to support the website**
 
-Alternately, you can indirectly make financial contributions to this website by using our [[Affiliate Links]] to [Amazon](http://www.amazon.com/gp/redirect.html?ie=UTF8&location=http%3A%2F%2Fwww.amazon.com%2F%3Fie%3DUTF8%26ref_%3Dgno_logo&tag=mosa-project-20&linkCode=ur2&camp=1789&creative=390957).   
+Alternately, you can indirectly make financial contributions to this website by using our [Affiliate Links to Amazon](http://www.amazon.com/gp/redirect.html?ie=UTF8&location=http%3A%2F%2Fwww.amazon.com%2F%3Fie%3DUTF8%26ref_%3Dgno_logo&tag=mosa-project-20&linkCode=ur2&camp=1789&creative=390957).   
 
 **Sponsors**
 
