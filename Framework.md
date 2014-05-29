@@ -1,4 +1,4 @@
-MOSA stands for the Managed Operating System Alliance. This framework is the result of the ongoing work of MOSA members, which specify [[Kernel Interfaces]], develop default implementations of these kernel interfaces and who spend their free time to build an advanced platform for managed operating systems. More general questions are answered in our [[FAQ]].
+MOSA stands for the Managed Operating System Alliance. This framework is the result of the ongoing work of MOSA members, which specify [[Kernel Interfaces]], develop default implementations of these kernel interfaces and who spend their free time to build an advanced platform for managed operating systems. More general questions are answered in our [[Frequently Asked Questions]].
 
 **Architecture**
 
