@@ -6,7 +6,7 @@ To go along with the MOSA Framework theme the compiler is not a compiler in a cl
 * Code generation basics
 * A set of independent compiler optimization stages
 
-*** Available optimization stages
+**Available optimization stages**
 
 The MOSA compiler framework is built around individual replaceable compiler stages (see [[MOSA Compiler Design]]), which can be combined to build compilers with varying levels of optimizations. This allows fine control over the optimization level vs. time and memory costs.
 
@@ -18,12 +18,12 @@ The following optimization stages are available in the MOSA compiler:
 
 The set of available optimizations is growing as these can be developed and tested independently. The MOSA compiler is developed to be open for research purposes and we hope to receive some research results as additional optimization stages.
 
-*** Features
+**Features**
 
 * [[Profile Conformance Check Stages]]
 * [[Various Linker Formats|Linker]]
 
-*** Testing
+**Testing**
 
 The MOSA source tree includes extensive tests of the MOSA compiler framework. To run the tests you should consult the [[Running Automated Test Suite]] page. 
 
