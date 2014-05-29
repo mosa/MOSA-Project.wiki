@@ -8,7 +8,7 @@ To go along with the MOSA Framework theme the compiler is not a compiler in a cl
 
 **Available optimization stages**
 
-The MOSA compiler framework is built around individual replaceable compiler stages (see [[MOSA Compiler Design]]), which can be combined to build compilers with varying levels of optimizations. This allows fine control over the optimization level vs. time and memory costs.
+The MOSA compiler framework is built around individual replaceable compiler stages (see [[Compiler Design]]), which can be combined to build compilers with varying levels of optimizations. This allows fine control over the optimization level vs. time and memory costs.
 
 The following optimization stages are available in the MOSA compiler:
 
