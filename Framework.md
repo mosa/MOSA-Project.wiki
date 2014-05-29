@@ -18,7 +18,7 @@ The MOSA [[Device Drivers Framework]] is a framework to develop modular, layered
 
 **MOSA Kernel**
 
-The MOSA [[Kernel]] component holds the interface definitions for [Specifications] published as part of the MOSA effort. These interfaces allow for the highly modular approach of MOSA. All components depend on these interfaces and these interfaces are the only means to communicate with other components.
+The MOSA [[Kernel]] component holds the interface definitions for [[Specifications]] published as part of the MOSA effort. These interfaces allow for the highly modular approach of MOSA. All components depend on these interfaces and these interfaces are the only means to communicate with other components.
 
 **MOSA Runtime**
 
