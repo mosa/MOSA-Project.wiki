@@ -1,34 +1,31 @@
-The Managed Operating System Alliance (MOSA) provides a set of tools, specifications and source code to foster development of managed operating systems based on the Common Intermediate Language. 
+MOSA is an open source software project to create a high quality, cross-platform, optimizing .NET compiler specifically designed to support a managed operating system based on 
 
-Read our [[Frequently Asked Questions]] section for more information.
+the .NET framework.
 
-**MOSA Compiler Framework**
+The MOSA project consists of:
 
-The MOSA [[Compiler Framework]] provides an highly modular, reusable and extensible compiler framework useable to create [JIT](http://en.wikipedia.org/wiki/Just-in-time_compilation) and [AOT](http://en.wikipedia.org/wiki/AOT_compiler compilers) for [CIL](http://en.wikipedia.org/wiki/Common_Intermediate_Language) with varying optimization levels easily.
+* [[Compiler]] - a high quality, cross-platform, optimizing .NET compiler.
+* [[Kernel]] - a small, micro-kernel operating system.
+* [[Device Drivers Framework]] - a modular, device drivers frame and device drivers.
 
-**MOSA Kernel**
+Read our [[Frequently Asked Questions]] for more information.
 
-The MOSA [[Kernel]] component holds the interface definitions for [[Specifications]] published as part of the MOSA effort. These interfaces allow for the highly modular approach of MOSA. All components depend on these interfaces and these interfaces are the only means to communicate with other components.
+### Getting Started
 
-**MOSA Device Drivers Framework**
+**Download**
 
-The MOSA [[Device Drivers Framework]] is a framework to develop modular, layered device drivers. It is a subproject of the MOSA Framework.
+The MOSA project is available as a [zip download](https://github.com/tgiphil/MOSA-Project/archive/master.zip or via git:
 
-**MOSA Runtime**
+<pre>
+git clone https://github.com/tgiphil/MOSA-Project.git
+</pre>
 
-The MOSA [[Runtime]] component aims to provide an implementation of the Common Language Infrastructure. It includes the virtual execution system (VES), metadata support, the common type system and garbage collection algorithms.
+Visit our [[Getting Started]] page on how to compile and run your first operating system.
 
-### Join the Discussion
+**Join the Discussion**
 
-We have our own IRC chat channel #mosa on irc.freenode.org ([browser-based IRC client](http://webchat.freenode.net/?channels=mosa)).
+We have our own IRC chat channel #mosa on irc.freenode.org. The IRC channel can be access via this [browser-based client](http://webchat.freenode.net/?channels=mosa)).
 
-### Participate in the Development
-
-* [[Run MOSA]]
-* [[Get Involved]]
-* Run the [[Automated Test Suite]]
-* [[Development Status]]
- 
 ### More Information
 
 * [[License]]
