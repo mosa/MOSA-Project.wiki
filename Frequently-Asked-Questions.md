@@ -59,7 +59,7 @@ The mono runtime is developed in C - we do not want unsafe code or code not comp
 
 Cosmos is designed to be an operating system toolkit plugin for Visual Studio. The Cosmos toolkit, once installed, integrates with Visual Studio in two significant ways. First, the toolkit introduces a new Cosmos project type that can launch and control the build process. Second, the toolkit integrates with Visual Studio’s debugger and provides break points and watches. The toolkit requires Microsoft’s implementation of the .NET framework to compile a Cosmos operating system.
 
-In comparison, MOSA has no dependencies on any Microsoft’s applications including Visual Studio, the .NET framework or Windows operation system. MOSA can run on Windows, Linux or the Apple’s OSX operating systems. The only caveat is that MOSA test suite uses Gallio and mbUnit test framework, which are currently only available for the Windows platform. In addition, MOSA is targeting the open source Mono .NET framework implementation.
+In comparison, MOSA has no dependencies on any Microsoft’s applications including Visual Studio, the .NET framework or Windows operation system. MOSA can run on Windows, Linux or the Apple’s OSX operating systems. The only caveat is that MOSA test suite uses xUnit test framework, which is currently only available for the Windows platform. In addition, MOSA is targeting the open source Mono .NET framework implementation.
 
 Another important difference is Cosmos compiles to Assembly ASM and uses Netwide Assembler, NASM, to finally compile to binary. MOSA compiles directly to binary and has its own linker implementation.
 
