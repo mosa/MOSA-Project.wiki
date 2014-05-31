@@ -1,16 +1,26 @@
 ### Prerequisites
 
-1. Download the MOSA source code. 
+Download the MOSA source code via a [zip download](https://github.com/mosa/MOSA-Project/archive/master.zip) or git:
 
-2. *Windows*: Install [Visual Studio 2013](http://www.visualstudio.com), any version including the free [Express Edition](http://www.microsoft.com/express/Downloads) from [Microsoft](http://www.microsoft.com).
+<pre>
+git clone https://github.com/tgiphil/MOSA-Project.git
+</pre>
 
-3. *Linux*: Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main_Page).
+**Windows**
+
+Install [Visual Studio 2013](http://www.visualstudio.com), any version including the free [Express Edition](http://www.microsoft.com/express/Downloads) from [Microsoft](http://www.microsoft.com).
+
+**Linux**
+
+Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main_Page).
 
 <pre>
 sudo apt-get -y install mono-devel qemu
 </pre>
 
-4. *MacOS*: Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main_Page).
+**Mac**
+
+Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main_Page).
 
 ### Running
 
