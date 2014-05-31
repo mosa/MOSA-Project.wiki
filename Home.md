@@ -1,6 +1,4 @@
-MOSA is an open source software project to create a high quality, cross-platform, optimizing .NET compiler specifically designed to support a managed operating system based on 
-
-the .NET framework.
+MOSA is an open source software project to create a high quality, cross-platform, optimizing .NET compiler specifically designed to support a managed operating system based on the .NET framework.
 
 The MOSA project consists of:
 
