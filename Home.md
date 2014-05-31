@@ -21,7 +21,7 @@ Visit our [[Getting Started]] page on how to compile and run your first operatin
 
 **Join the Discussion**
 
-We have our own IRC chat channel #mosa on irc.freenode.org. The IRC channel can be access via this [browser-based client](http://webchat.freenode.net/?channels=mosa)).
+We have our own IRC chat channel #mosa on irc.freenode.org. The IRC channel can be access via this [browser-based client](http://webchat.freenode.net/?channels=mosa).
 ### Current Status
 
 The MOSA compiler supports:
