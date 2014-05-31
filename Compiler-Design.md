@@ -4,9 +4,9 @@ The MOSA Compiler Framework is based on the idea of a pipeline. Every method is 
 * [[Transformation Stages]] - Transform the instruction stream between various representations
 * [[Optimization Stages]] - Various stages intended to optimize the code to execute faster
 * [[Register Allocation]] - Allocate architecture specific registers to operands used in the instruction stream
-* [[Compiler Backends]] - Generate code from the intermediate and partially architecture specific representations
+* [[Compiler Backends]] - Generate code from the intermediate and architecture specific representations
 
-The compiler framework provides predefined pieces of this pipeline. Some parts, especially the code generation are provided by MOSA Platform Backends, such as the [[x86 backend]] included in the MOSA Framework.
+The compiler framework provides predefined pieces of this pipeline. Some parts, especially the code generation, are provided by the architecture specific stages, such as for the x86 platform.
 
 **Intermediate representations**
 
