@@ -4,7 +4,7 @@ These are questions we're frequently answering in our IRC channel, the mailing l
 
 **1. What does MOSA stand for?**
 
-Managed Operation System Alliance. It is an alliance of two independent projects SharpOS and Ensemble OS that are working to create a .NET based operating system. As operating systems share a lot of common groundwork MOSA aims to standardize interfaces in order to foster portability and to provide both projects with basic implementations of these interfaces.
+Managed Operation System Alliance. It was an alliance with the SharpOS project to create a .NET based operating system. As operating systems share a lot of common groundwork MOSA aims to standardize interfaces in order to foster portability and to provide both projects with basic implementations of these interfaces.
 
 **2. Who can join?**
 
