@@ -8,7 +8,7 @@ Managed Operation System Alliance. It was an alliance with the SharpOS project t
 
 **2. Who can join?**
 
-Anyone who is interested in operating system or .NET development can join the alliance. You have to keep in mind our [[License|New BSD License]] for your contributions though.
+Anyone who is interested in operating system or .NET development can join the alliance. You have to keep in mind our [[New BSD License|License]] for your contributions though.
 
 **3. What was the reason for creating MOSA?**
 
