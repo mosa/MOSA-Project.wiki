@@ -4,7 +4,7 @@ The MOSA project consists of:
 
 * [[Compiler]] - a high quality, cross-platform, optimizing .NET compiler.
 * [[Kernel]] - a small, micro-kernel operating system.
-* [[Device Drivers Framework]] - a modular, device drivers frame and device drivers.
+* [[Device Drivers Framework]] - a modular, device drivers framework and device drivers.
 
 Read our [[Frequently Asked Questions]] for more information.
 
