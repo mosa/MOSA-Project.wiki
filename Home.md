@@ -14,7 +14,7 @@ Read our [[Frequently Asked Questions]] for more information.
 
 **Download**
 
-The MOSA project is available as a [zip download](https://github.com/tgiphil/MOSA-Project/archive/master.zip or via git:
+The MOSA project is available as a [zip download](https://github.com/mosa/MOSA-Project/archive/master.zip) or via git:
 
 <pre>
 git clone https://github.com/tgiphil/MOSA-Project.git
