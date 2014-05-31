@@ -1,5 +1,3 @@
-### Get involved
-
 We need your help!
 
 ### Contribution process
