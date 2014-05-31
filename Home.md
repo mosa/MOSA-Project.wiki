@@ -6,8 +6,7 @@ The MOSA project consists of:
 * [[Kernel]] - a small, micro-kernel operating system.
 * [[Device Drivers Framework]] - a modular, device drivers framework and device drivers.
 
-Read our [[Frequently Asked Questions]] for more information.
-
+Read our [[Frequently Asked Questions]] for more about this project.
 ### Getting Started
 
 **Download**
@@ -23,6 +22,15 @@ Visit our [[Getting Started]] page on how to compile and run your first operatin
 **Join the Discussion**
 
 We have our own IRC chat channel #mosa on irc.freenode.org. The IRC channel can be access via this [browser-based client](http://webchat.freenode.net/?channels=mosa)).
+### Current Status
+
+The MOSA compiler supports:
+
+* almost all non-object oriented code (arithmetic, assignment, bitwise logic, bitwise shifts, boolean logic, conditional evaluation, equality testing, calling functions, increment and decrement,  member selection, object size, order relations, reference and dereference, sequencing, and subexpression grouping), 
+* basic object oriented code (such as new operator, member methods and virtual methods), 
+* basic type conversion (implicit type and explicit type conversion on primitives types and "is" and "as" operators), 
+* generic code (example, List<T>), and
+* delegates (static and non-static) and with optional parameters.
 
 ### More Information
 
