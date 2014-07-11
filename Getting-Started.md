@@ -3,7 +3,7 @@
 Download the MOSA source code via a [zip download](https://github.com/mosa/MOSA-Project/archive/master.zip) or git:
 
 <pre>
-git clone https://github.com/tgiphil/MOSA-Project.git
+git clone https://github.com/mosa/MOSA-Project.git
 </pre>
 
 **Windows**
