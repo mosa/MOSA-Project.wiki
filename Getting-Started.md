@@ -26,10 +26,14 @@ Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main
 
 On Windows, double click on the "Compile.bat" script in the root directory to compiler all the tools, sample kernels, and demos.
 
-Next double click on the "Launcher.bat" script, which will bring up the a GUI tool that can:
+Next double click on the "Launcher.bat" script, which will bring up the MOSA Launcher tool (screenshot below) that can:
 
-* Compile the operating systems
-* Create an virtual disk image, with the compiled binary and boot loader
+* Compile the operating system
+* Create a virtual disk image, with the compiled binary and boot loader
 * Launch a virtual machine instance (QEMU by default)
 
-See some [[Screenshots]].
+By default, the reference CoolWorld operating system demo is pre-selected. Click the "Compiler and Emulator" button to compile and launch the demo.
+
+![MOSA Launcher](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20Launcher.png)
+
+![MOSA CoolWorld Demo](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20QEMU%20CoolWorld.png)
