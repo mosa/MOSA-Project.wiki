@@ -24,13 +24,12 @@ Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main
 
 ### Running
 
-On Windows, double click on the "Run-HelloWorld.bat" script in the root directory. On Linux, execute the "Run-HelloWorld.sh" script in the root directory.
+On Windows, double click on the "Compile.bat" script in the root directory to compiler all the tools, sample kernels, and demos.
 
-The scripts will:
+Next double click on the "Launcher.bat" script, which will bring up the a GUI tool that can:
 
-* Compile MOSA compiler, tools, and sample hello world kernel.
-* Compile the hello world kernel to native binary using the MOSA compiler.
-* Create an virtual disk image, format it, and then copy the compiled binary and boot loader to the disk image.
-* Launch QEMU with the virtual disk image.
+* Compile the operating systems
+* Create an virtual disk image, with the compiled binary and boot loader
+* Launch a virtual machine instance (QEMU by default)
 
 See some [[Screenshots]].
