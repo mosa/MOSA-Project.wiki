@@ -1,1 +1,0 @@
-This stage translates the Common Intermediate Language (CIL) to the high level-IR (HIR) used by the compiler framework internally. 
