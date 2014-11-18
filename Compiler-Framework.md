@@ -1,4 +1,4 @@
-To go along with the MOSA Framework theme the compiler is not a compiler in a classical sense. It rather provides building blocks, which if combined properly enable the AOT and JIT compilation of CIL images for a managed operating system. These building blocks consist of:
+The MOSA Compiler Framework provides building blocks, which if combined properly enable the AOT and JIT compilation of CIL images for a managed operating system. These building blocks consist of:
 
 * A method compiler framework
 * An intermediate representation of IL instructions
@@ -12,9 +12,10 @@ The MOSA compiler framework is built around individual replaceable compiler stag
 
 The following optimization stages are available in the MOSA compiler:
 
-* Constant Propagation
 * Fast, simple dominance calculation
-* SSA Transformation 
+* SSA Transformation
+* Conditional Constant Propagation
+* IR Optimizations: Strength Reduction, Constant Folding and Propagation, Dead Code Elimination
 
 The set of available optimizations is growing as these can be developed and tested independently. The MOSA compiler is developed to be open for research purposes and we hope to receive some research results as additional optimization stages.
 
