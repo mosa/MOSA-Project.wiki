@@ -36,8 +36,10 @@ The compiler command line switches are split into various categories described b
 
 | Switch | Description |
 |-----------|-----------|
-| -sa | Enabled transformation of IR code into [Static Single Assignment (SSA) form](http://en.wikipedia.org/wiki/Static_single_assignment_form) |
-| -ssa | Enabled various optimization while in SSA form; such as [strength reduction](http://en.wikipedia.org/wiki/Strength_reduction), [constant folding](http://en.wikipedia.org/wiki/Constant_folding), [copy propagation](http://en.wikipedia.org/wiki/Copy_propagation) and [dead code elimination](http://en.wikipedia.org/wiki/Dead_code_elimination) |
+| -ssa | Enabled transformation of IR code into [Static Single Assignment (SSA) form](http://en.wikipedia.org/wiki/Static_single_assignment_form) |
+| -optimize | Enabled optimization; such as [strength reduction](http://en.wikipedia.org/wiki/Strength_reduction), [constant folding](http://en.wikipedia.org/wiki/Constant_folding), [copy propagation](http://en.wikipedia.org/wiki/Copy_propagation) and [dead code elimination](http://en.wikipedia.org/wiki/Dead_code_elimination) |
+| -promote-temps | Enables temporary variables promotion optimization |
+| -sa | Performs static allocations at compile time |
 
 ### Linker
 
