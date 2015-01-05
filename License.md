@@ -36,4 +36,4 @@ THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
 THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY 
 OF SUCH DAMAGE.
 </pre>
-We will accept contributions submitted under the New BSD License or the compatible [MIT/X11 License](http://en.wikipedia.org/wiki/MIT_License). Note: GNU licenses are not incomparable with our BSD license. 
+We will accept contributions submitted under the New BSD License or the compatible [MIT/X11 License](http://en.wikipedia.org/wiki/MIT_License). Note: GNU licenses are not compatible with the BSD license. 
