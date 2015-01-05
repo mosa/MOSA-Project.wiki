@@ -1,3 +1,5 @@
+**Warning:** *These instructions are out of date.*
+
 While most of the development and testing of MOSA is done using virtualization software, MOSA does indeed boot on real hardware too. 
 
 Here are detailed instructions for writing MOSA operating system to a USB Drive:
