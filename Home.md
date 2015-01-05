@@ -11,9 +11,9 @@ MOSA is an open source software project aiming to create a high quality, cross-p
 
 The MOSA project consists of:
 
-* [[Compiler]] - a high quality, multithreaded, cross-platform, optimizing .NET compiler.
-* [[Kernel]] - a small, micro-kernel operating system.
-* [[Device Drivers Framework]] - a modular, device drivers framework and device drivers.
+* Compiler - a high quality, multithreaded, cross-platform, optimizing .NET compiler.
+* Kernel - a small, micro-kernel operating system.
+* Device Drivers Framework - a modular, device drivers framework and device drivers.
 
 Read our [Frequently Asked Questions](https://github.com/mosa/MOSA-Project/wiki/Frequently-Asked-Questions) for more about this project.
 
@@ -71,6 +71,10 @@ Next double click on the "Launcher.bat" script, which will bring up the MOSA Lau
 * Launch a virtual machine instance (QEMU by default)
 
 By default, the CoolWorld operating system demo is pre-selected. Click the "Compiler and Emulator" button to compile and launch the demo.
+
+![MOSA Launcher](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20Launcher.png)
+
+![MOSA CoolWorld Demo](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20QEMU%20CoolWorld.png)
 
 ### Join the Discussion
 
