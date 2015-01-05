@@ -59,19 +59,18 @@ The following examples show the usage of mosacl for certain tasks.
 **Creating a native portable executable for a managed executable**
 
 <pre>
-mosacl -a=x86 -f=PE -o name-native.exe name.exe
+mosacl -a=x86 -f=ELF32 -o name-native.exe name.exe
 </pre>
 
 **Generating a map file for a binary**
 
 <pre>
-mosacl -a=x86 -f=PE --map=name-native.map -o name-native.exe name.exe
+mosacl -a=x86 -f=ELF32 --map=name-native.map -o name-native.exe name.exe
 </pre>
 
 **Creating a bootable kernel image using the portable executable format and a multiboot compliant bootloader**
 
 <pre>
-mosacl -a=x86 -f=PE -b=mb0.7 -o kernel-image.exe kernel.exe
+mosacl -a=x86 -f=ELF32 -b=mb0.7 -o kernel-image.exe kernel.exe
 </pre>
 
-The portable executable format is not supported by most boot loaders. 
