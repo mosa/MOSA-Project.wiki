@@ -1,11 +1,13 @@
-[![Build status][build-status-image]][build-status]  [![Issue Stats][pull-requests-image]][pull-requests]  [![Issue Stats][issues-closed-image]][issues-closed]
+[![Build status][build-status-image]][build-status] [![Bountysource][bounty-image]][bounty-issues]  [![Issue Stats][pull-requests-image]][pull-requests]  [![Issue Stats][issues-closed-image]][issues-closed]
 
-[build-status-image]: https://ci.appveyor.com/api/projects/status/dq5e28x88m6h044i/branch/master?svg=true
-[build-status]: https://ci.appveyor.com/project/mosa/mosa-project/branch/master
+[build-status-image]: https://ci.appveyor.com/api/projects/status/gmeosk7sa6su8rb3/branch/master?svg=true
+[build-status]: https://ci.appveyor.com/project/MOSA/mosa-project
 [pull-requests-image]: http://www.issuestats.com/github/mosa/mosa-project/badge/pr
 [pull-requests]: http://www.issuestats.com/github/mosa/mosa-project
 [issues-closed-image]: http://www.issuestats.com/github/mosa/mosa-project/badge/issue
 [issues-closed]: http://www.issuestats.com/github/mosa/mosa-project
+[bounty-image]: https://api.bountysource.com/badge/team?team_id=55027&style=bounties_received
+[bounty-issues]: https://api.bountysource.com/badge/team?team_id=55027&style=bounties_received
 
 MOSA is an open source software project aiming to create a high quality, cross-platform, optimizing .NET compiler designed specifically to support a managed operating system based on the .NET framework.
 
