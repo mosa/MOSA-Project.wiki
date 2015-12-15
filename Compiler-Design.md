@@ -12,8 +12,8 @@ The compiler framework provides predefined pieces of this pipeline. Some parts, 
 
 The compiler framework uses a linear intermediate representation to transform the source program text into machine code. There are several levels of intermediate representations before code generation. These are:
 
-* [[CIL]] - Common Intermediate Language
-* [[IR]] - High-Level Intermediate Representation
-* [[MIR]] - Machine specific Intermediate Representation
+* CIL - Common Intermediate Language
+* IR - High-Level Intermediate Representation
+* MIR - Machine specific Intermediate Representation
 
 During compilation of an CIL method the instructions are represented by CIL instruction classes and moving forward, the linear instruction stream is modified to use instructions from the intermediate representation. In some cases an instruction from the intermediate representation can not be emitted directly to machine code and it is replaced by a sequence of machine specific instruction objects. The machine specific instruction classes are provided by the appropriate platform. There are other uses for machine specific instruction classes, but the main use is effective code generation.
