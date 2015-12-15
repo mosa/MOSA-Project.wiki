@@ -10,10 +10,10 @@ There are several transformation stages available in the compiler framework:
 * Operand Assignment Stage
 * Static Allocation Resolution Stage
 * CIL Transformation Stage
-* Dominance Calculation Stage
 * Phi Placement Stage
 * Enter SSA Stage
-* Optimizations
+* Sparse Conditional Constant Propagation Stage
+* IR Optimizations
 * Leave SSA Stage
 * Stack Layout Stage
 * Platform Intrinsic Transformation Stage
