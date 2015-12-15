@@ -1,6 +1,6 @@
 The MOSA Compiler Framework is based on the idea of a pipeline. Every method is compiled by a method compiler, that specifies the pipeline to use for compilation. Such a pipeline may consist of any number of compilation stages. These stages can be grouped into various kinds:
 
-* Compiler Frontends]] - Create an instruction stream from a source specific representation, such as CIL or Java byte code
+* Compiler Frontends - Create an instruction stream from a source specific representation, such as CIL or Java byte code
 * [[Transformation Stages]] - Transform the instruction stream between various representations
 * Optimization Stages - Various stages intended to optimize the code to execute faster
 * Register Allocation - Allocate architecture specific registers to operands used in the instruction stream
