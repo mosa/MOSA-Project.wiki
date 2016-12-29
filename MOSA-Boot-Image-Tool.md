@@ -26,7 +26,7 @@ The configuration file is a list of options, one per line, with arguments sepera
 |--------|--------|--------|
 | -volume | Volume Name | Set the volume name for the first partition |
 | -blocks | # of Blocks | Set the number of 512-byte blocks |
-| -fat16 |  | Use FAT12 file system |
+| -fat12 |  | Use FAT12 file system |
 | -fat16 |  | Use FAT16 file system |
 | -fat32 |  | Use FAT32 file system (untested) |
 | -vhd |  | Create image in VHD (Virtual PC/Virtual Server) format |
