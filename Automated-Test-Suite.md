@@ -4,7 +4,7 @@ Execute the script **RunAllUnitTestsWithPause.bat** in the \Tests subdirectory.
 RunAllUnitTestsWithPause.bat
 </pre>
 
-The tests will take a few minutes to run on modern PC. The results of all tests will be automatically displayed on the screen. The last line shows the total number of tests and failed tests, and the total time. Similar to the following:
+The unit tests will take a few minutes to execute on modern PC. The results of all tests will be automatically displayed on the screen. The last line shows the total number of tests and failed tests, and the total time. Similar to the following:
 
 <pre>
 Total Elapsed: 95.3 secs
