@@ -1,4 +1,4 @@
-Double click on the "RunAllUnitTestsWithPause.bat" script in the Tests subdirectory. 
+Execute the script **RunAllUnitTestsWithPause.bat** in the \Tests subdirectory. 
 
 <pre>
 RunAllUnitTestsWithPause.bat
