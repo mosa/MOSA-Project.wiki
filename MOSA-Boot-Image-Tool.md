@@ -1,6 +1,8 @@
 The tool accepts two command line options:
 
-<pre>Mosa.Tool.CreateBootImage.exe <configuration file> <destination image file></pre>
+<pre>
+Mosa.Tool.CreateBootImage.exe [configuration file] [destination image file]
+</pre>
 
 Below is sample configuration file:
 
