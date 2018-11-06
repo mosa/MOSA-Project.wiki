@@ -45,11 +45,11 @@ We are developing an entirely new Runtime as part of the MOSA effort. This runti
 
 **11. Which .NET assemblies are available?**
 
-There are plans to reuse the assemblies provided by the mono project where appropriate. We will adapt their code and replace their system calls and native code interfaces with our specification based approach.
+There are plans to reuse the assemblies provided by the .NET Core where appropriate. We will adapt their code and replace their system calls and native code interfaces with our specification based approach.
 
 **12. Is this based on Microsoft Singularity?**
 
-No. We do not share or reuse any code from Microsoft Singularity. We strongly discourage developers from even looking at their code in order to not get tainted. Our code is developed from scratch and our developers have invested a lot of time in the design.
+No. We do not share or reuse any code from Microsoft Singularity. Our code is developed from scratch and our developers have invested a lot of time in the design.
 
 **13. Why not reuse the Mono runtime or the SSCLI?**
 
@@ -59,7 +59,7 @@ The mono runtime is developed in C - we do not want unsafe code or code not comp
 
 Cosmos is designed to be an operating system toolkit plugin for Visual Studio. The Cosmos toolkit, once installed, integrates with Visual Studio in two significant ways. First, the toolkit introduces a new Cosmos project type that can launch and control the build process. Second, the toolkit integrates with Visual Studio’s debugger and provides break points and watches. The toolkit requires Microsoft’s implementation of the .NET framework to compile a Cosmos operating system.
 
-In comparison, MOSA has no dependencies on any Microsoft’s applications including Visual Studio, the .NET framework or Windows operation system. MOSA can run on Windows, Linux or the Apple’s OSX operating systems. The only caveat is that MOSA test suite uses xUnit test framework, which is currently only available for the Windows platform. In addition, MOSA is targeting the open source Mono .NET framework implementation.
+In comparison, MOSA has no dependencies on any Microsoft’s applications including Visual Studio, the .NET framework or Windows operation system. MOSA can run on Windows, Linux or the Apple’s OSX operating systems. 
 
 Another important difference is Cosmos compiles to Assembly ASM and uses Netwide Assembler, NASM, to finally compile to binary. MOSA compiles directly to binary and has its own linker implementation.
 
