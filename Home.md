@@ -1,7 +1,5 @@
 [![Build status][build-status-image]][build-status]   [![License][github-license]][github-license-link]  [![Issues][github-issues]][github-issues-link]  [![Stars][github-stars]][github-stars-link]  [![Forks][github-forks]][github-forks-link]  [![Gitter Chat][gitter-image]][gitter-chat]
 
-[![Issue Stats][pull-requests-image]][pull-requests]  [![Issue Stats][issues-closed-image]][issues-closed]
-
 [![Bountysource][bounty-image]][bounty-issues]  
 
 [build-status-image]: https://ci.appveyor.com/api/projects/status/gmeosk7sa6su8rb3/branch/master?svg=true
@@ -25,15 +23,43 @@
 [github-issues-link]: https://github.com/mosa/MOSA-Project/issues
 [github-license-link]: https://raw.githubusercontent.com/mosa/MOSA-Project/master/LICENSE.txt
 
-MOSA is an open source software project aiming to create a high quality, cross-platform, optimizing .NET compiler designed specifically to support a managed operating system based on the .NET framework.
+MOSA is an open source software project that natively executes .NET applications within a virtual hypervisor or on bare metal hardware!
 
 The MOSA project consists of:
 
-* Compiler - a high quality, multithreaded, cross-platform, optimizing .NET compiler.
-* Kernel - a small, micro-kernel operating system.
-* Device Drivers Framework - a modular, device drivers framework and device drivers.
+* Compiler - a high quality, multithreaded, cross-platform, optimizing .NET compiler
+* Kernel - a small, micro-kernel operating system
+* Device Drivers Framework - a modular, device drivers framework and device drivers
+* Debugger - QEMU-based debugger
 
 Read our [Frequently Asked Questions](https://github.com/mosa/MOSA-Project/wiki/Frequently-Asked-Questions) for more information about this project.
+
+### Current Status
+
+The target platforms are:
+
+* Intel X86/32-bit (stable)
+* Intel X64 (in development)
+* ARM v6 (in early development)
+
+The MOSA compiler supports nearly all and object oriented non-object oriented code, including:
+
+* Generic Code (example: List<T>)
+* Delegates (static and non-static) and with optional parameters
+* Exception Handling (try, finally, and catch code blocks)
+
+The MOSA compiler seeks to provide high quality code generation using the following optimizations:
+
+* Constant Folding and Propagation 
+* Strength Reduction optimization
+* Dead Code Elimination
+* Single Static Assignment (SSA)
+* Global Value Numbering / Common Subexpession Elimination
+* Sparse Conditional Constant Propagation
+* Inlined Expansion
+* Loop-Invariant Code Motion
+* Block Reordering
+* Greedy Register Allocation
 
 ### Getting Started
 
@@ -49,20 +75,21 @@ git clone https://github.com/mosa/MOSA-Project.git
 
 You will also need the following prerequisites:
 
-**All Platforms**
-
-[EditorConfig](http://editorconfig.org/) plugin for your IDE.
-
 **Windows**
 
-Install any [Visual Studio](http://www.visualstudio.com) version 2015 or newer.
+Install any [Visual Studio](http://www.visualstudio.com) version 2018 or newer. All editions are supported including the fully-featured free [Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs).
 
-All editions are supported including the fully-featured free [Community Edition](https://www.visualstudio.com/products/visual-studio-community-vs).
+Note: The MOSA source code repository includes [Qemu](http://wiki.qemu.org/Main_Page) virtual emulator for Windows.
+
+The [CodeMaid](http://www.codemaid.net/) Visual Studio Extension is strongly recommended for MOSA contributors.
 
 **Linux**
 
 Install [Mono](http://www.mono-project.com) and [Qemu](http://wiki.qemu.org/Main_Page).
 
+The minimum supported version of Mono is 5.16.
+
+If using the APT package manager you can use the following command to quickly set up QEMU and Mono
 <pre>
 sudo apt-get -y install mono-devel qemu
 </pre>
@@ -85,26 +112,11 @@ Next double click on the "Launcher.bat" script, which will bring up the MOSA Lau
 
 By default, the CoolWorld operating system demo is pre-selected. Click the "Compile and Run" button to compile and launch the demo.
 
-![MOSA Launcher](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20Launcher.png)
-
-![MOSA CoolWorld Demo](https://raw.githubusercontent.com/mosa/MOSA-Screenshots/master/MOSA%20QEMU%20CoolWorld.png)
-
-### Current Status
-
-The MOSA compiler supports:
-
-* almost all non-object oriented code (arithmetic, assignment, bitwise logic, bitwise shifts, boolean logic, conditional evaluation, equality testing, calling functions, increment and decrement,  member selection, object size, order relations, reference and dereference, sequencing, and subexpression grouping), 
-* basic object oriented code (such as new operator, member methods and virtual methods), 
-* basic type conversion (implicit type and explicit type conversion on primitives types and "is" and "as" operators), 
-* generic code (example, List<T>), and
-* delegates (static and non-static) and with optional parameters.
-* exception handling (try, finally, and catch code blocks)
-
 ### Join the Discussion
 
 Join us on [Gitter chat][gitter-chat]. This is the most interactive way to connect to MOSA's development team.
 
-
 ### License
 
 MOSA is licensed under the [New BSD License](http://en.wikipedia.org/wiki/New_BSD).
+
