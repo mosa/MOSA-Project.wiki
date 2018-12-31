@@ -1,43 +1,21 @@
-The tool accepts two command line options:
+The tool several command line options. Sample:
 
 <pre>
-Mosa.Tool.CreateBootImage.exe [configuration file] [destination image file]
+Mosa.Tool.CreateBootImage.exe -o bin/Mosa.HelloWorld.x86.img --mbr Tools/syslinux/3.72/mbr.bin --boot Tools/syslinux/3.72/ldlinux.bin --syslinux --volume-label MOSABOOT --blocks 25000 --filesystem fat16 --format img Tools/syslinux/3.72/ldlinux.sys Tools/syslinux/3.72/mboot.c32 Demos/unix/syslinux.cfg bin/Mosa.HelloWorld.x86.bin,main.exe
 </pre>
 
-Below is sample configuration file:
-
-<pre>
---volume MOSABOOT
---blocks 9216
---fat16
---vhd
---syslinux
-
---mbr syslinux/syslinux-mbr.bin
---boot syslinux/syslinux-boot.bin
-
---file hello.exe   main.exe
---file syslinux/mboot.c32
---file syslinux/syslinux.cfg
---file syslinux/ldlinux.sys
-</pre>
-
-The configuration file is a list of options, one per line, with arguments seperated by a tab. The following options are supported:
+The following options are supported:
 
 | option | Arguments | Description |
 |--------|--------|--------|
 | --volume | Volume Name | Set the volume name for the first partition |
 | --blocks | # of Blocks | Set the number of 512-byte blocks |
-| --fat12 |  | Use FAT12 file system |
-| --fat16 |  | Use FAT16 file system |
-| --fat32 |  | Use FAT32 file system (untested) |
-| --vhd |  | Create image in VHD (Virtual PC/Virtual Server) format |
-| --vdi |  | Create image in VDI (VirtualBox) format |
-| --img |  | Create image in IMG format |
+| --filesystem | fat12/fat16/fat32 | File System type |
+| --format | img/vhd/vdi/vmdk/img | Disk Image Format |
 | --syslinux |  | Patch disk image for syslinux |
 | --mbr | Filename | Use file for Master Boot Record |
 | --boot | Filename | Use file for Boot Record |
-| --file | Filename, Destination | Include file in file system |
+|  | Filename[,Destination] | Include file in file system. Optional Destination will rename the file |
 
 The tool can create disk images for the following emulators:
 
