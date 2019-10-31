@@ -13,5 +13,6 @@ Alternately, you can indirectly make financial contributions to this website by 
 | Bruce Markham (illuminus86) | $20.00 |
 | Simon Wollwage (rootnode) | $10.00 |
 | Phil Garcia (tgiphil) | $220.00 |
+| Sebastian Loncar (Arakis) | $50.00 |
 
-Total amount of donations: *$250.00*
+Total amount of donations: *$300.00*
